@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanika, Please Forgive Me ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Hearts Background -->
+  <div class="hearts"></div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1 class="title">Hi Kanika ❤️</h1>
+
+    <!-- Question 1 -->
+    <div class="question" id="q1">
+      <p>Hi Kanika!</p>
+      <div class="buttons">
+        <button class="yes" onclick="nextQuestion('q1','q2')">Hi</button>
+        <button class="no run-btn">Bye</button>
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question" id="q2" style="display: none;">
+      <p>Did I do a mistake?</p>
+      <div class="buttons">
+        <button class="yes" onclick="nextQuestion('q2','q3')">Yes</button>
+        <button class="yes" onclick="showFinal()">No</button>
+      </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question" id="q3" style="display: none;">
+      <p>Will you forgive me? 🥺</p>
+      <div class="buttons">
+        <button class="yes" onclick="showFinal()">Yes ❤️</button>
+        <button class="no run-btn">No 💔</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
